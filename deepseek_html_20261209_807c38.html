@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Стоматологическая клиника «Здоровье» в Махачкале — терапия, ортопедия, брекеты</title>
+<meta name="description" content="Стоматология «Здоровье» в Махачкале. Полный спектр услуг: терапия, ортопедия, хирургия, ортодонтия, гигиена. Рейтинг 4,5 на Яндекс.Картах. Ежедневно 08:00–21:00.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFFFFF; --bg-soft:#F5F7FB; --bg-tint:#E8F0FF;
+  --line:#E4E8F0; --line-strong:#D0D6E4;
+  --blue:#1F5AFF; --blue-hover:#0F47E0; --blue-soft:#E8F0FF;
+  --navy:#0F1E4A; --navy-2:#1A2A5C; --sky:#60A5FA;
+  --red:#EF4444; --red-soft:#FEF2F2; --red-line:#FECACA;
+  --green:#10B981; --green-dark:#059669; --green-soft:#ECFDF5; --green-line:#A7F3D0;
+  --gold:#F59E0B;
+  --ink:#0A0E1A; --ink-2:#2A3244; --muted:#6B7280; --muted-2:#9AA1AE;
+  --r-xs:10px; --r-sm:14px; --r:20px; --r-lg:28px; --r-pill:999px;
+  --shadow-sm:0 2px 6px rgba(10,14,26,.04), 0 10px 24px -14px rgba(10,14,26,.08);
+  --shadow:0 4px 12px rgba(10,14,26,.05), 0 24px 48px -20px rgba(10,14,26,.14);
+  --shadow-blue:0 12px 28px -12px rgba(31,90,255,.55);
+  --shadow-green:0 14px 32px -12px rgba(16,185,129,.55);
+  --container:1200px;
+  --gap-in:28px; --gap-card:18px; --gap-block:56px; --gap-section:112px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  font-family:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.5;
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+  overflow-x:hidden;
+}
+img{display:block;max-width:100%;}
+a{color:inherit;text-decoration:none;}
+
+.container{max-width:var(--container);margin:0 auto;padding:0 24px;}
+.section{padding:var(--gap-section) 0;}
+.section.soft{background:var(--bg-soft);}
+
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);
+}
+.eyebrow::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--blue);flex-shrink:0;}
+.accent{color:var(--blue);}
+
+h1,h2,h3{color:var(--ink);}
+h1{font-size:clamp(38px,5vw,68px);font-weight:800;line-height:1.03;letter-spacing:-.03em;}
+h2{font-size:clamp(30px,3.8vw,48px);font-weight:800;line-height:1.06;letter-spacing:-.025em;}
+h3{font-size:clamp(21px,2.2vw,25px);font-weight:700;line-height:1.2;letter-spacing:-.015em;}
+.lead{font-size:17px;line-height:1.55;color:var(--muted);max-width:500px;}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:16px 28px;border-radius:var(--r-pill);
+  font-family:inherit;font-size:15px;font-weight:600;
+  border:none;cursor:pointer;white-space:nowrap;
+  transition:transform .3s var(--ease), background .3s var(--ease), box-shadow .3s var(--ease), border-color .3s var(--ease);
+  will-change:transform;
+}
+.btn svg{width:18px;height:18px;flex-shrink:0;}
+.btn-wa{background:var(--green);color:#fff;box-shadow:var(--shadow-green);}
+.btn-wa:hover{background:var(--green-dark);transform:translateY(-2px);box-shadow:0 18px 38px -14px rgba(16,185,129,.65);}
+.btn-wa:active{transform:translateY(0);}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line-strong);}
+.btn-ghost:hover{background:var(--bg-soft);border-color:var(--ink);transform:translateY(-2px);}
+
+/* ============ HERO ============ */
+.hero{
+  display:grid;grid-template-columns:1fr minmax(420px,46%);
+  min-height:92vh;align-items:stretch;position:relative;
+}
+.hero-text{
+  display:flex;align-items:center;
+  padding:88px 56px 88px max(24px, calc((100vw - var(--container)) / 2 + 24px));
+}
+.hero-text-inner{display:flex;flex-direction:column;gap:26px;max-width:600px;width:100%;}
+.hero-text-inner h1{margin-top:-4px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px;}
+
+.hero-visual{position:relative;min-height:92vh;background:var(--navy);overflow:hidden;}
+.hero-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.02);transition:transform 1.2s var(--ease);}
+.hero-visual::after{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(100deg,
+    #FFFFFF 0%, rgba(255,255,255,0.55) 8%,
+    rgba(15,30,74,0.10) 26%, rgba(15,30,74,0.45) 62%,
+    rgba(15,30,74,0.82) 100%);
+}
+.hero-badge{
+  position:absolute;left:40px;bottom:40px;z-index:2;
+  display:inline-flex;align-items:center;gap:10px;
+  padding:12px 20px;border-radius:var(--r-pill);
+  background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.28);
+  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  color:#fff;font-size:13px;font-weight:600;
+}
+.hero-badge .star{color:var(--gold);font-size:15px;}
+
+.hero-metrics-wrap{position:relative;z-index:3;margin-top:-88px;pointer-events:none;}
+.hero-metrics{
+  display:grid;grid-template-columns:repeat(2,minmax(180px,240px));
+  gap:16px;justify-content:end;
+  padding:0 max(24px, calc((100vw - var(--container)) / 2 + 24px));
+  pointer-events:auto;
+}
+.mini-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--r);
+  padding:20px 22px;box-shadow:0 24px 56px -24px rgba(10,14,26,.28);
+  transition:transform .35s var(--ease), box-shadow .35s var(--ease);
+}
+.mini-card:hover{transform:translateY(-4px);box-shadow:0 32px 64px -24px rgba(10,14,26,.35);}
+.mini-card .num{font-size:clamp(34px,3.6vw,46px);font-weight:800;line-height:1;letter-spacing:-.04em;}
+.mini-card .num.blue{color:var(--blue);}
+.mini-card .num.navy{color:var(--navy);}
+.mini-card .label{font-size:12.5px;color:var(--muted);font-weight:500;margin-top:8px;line-height:1.35;}
+
+/* ============ SECTION HEAD ============ */
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:var(--gap-block);flex-wrap:wrap;}
+.section-head .eyebrow{margin-bottom:18px;}
+.section-head p{max-width:420px;font-size:16px;color:var(--muted);line-height:1.55;}
+
+/* ============ PROCESS STRIP ============ */
+.process-strip{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:20px;
+  background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);
+  padding:28px 32px;margin-bottom:var(--gap-block);
+}
+.step{display:flex;gap:14px;align-items:flex-start;}
+.step-num{
+  width:34px;height:34px;border-radius:50%;
+  background:var(--blue-soft);color:var(--blue);
+  display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:700;flex-shrink:0;
+}
+.step-body strong{display:block;font-size:15px;font-weight:700;color:var(--ink);margin-bottom:4px;line-height:1.3;}
+.step-body span{font-size:13.5px;color:var(--muted);line-height:1.45;display:block;}
+
+/* ============ SERVICES ============ */
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap-card);}
+.service-card{
+  position:relative;display:flex;flex-direction:column;
+  background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);
+  overflow:hidden;
+  transition:transform .35s var(--ease), box-shadow .35s var(--ease), border-color .35s var(--ease);
+}
+.service-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:3px;
+  background:var(--blue);transform:scaleX(0);transform-origin:left;
+  transition:transform .35s var(--ease);z-index:4;
+}
+.service-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--line-strong);}
+.service-card:hover::before{transform:scaleX(1);}
+
+.card-img{position:relative;height:200px;overflow:hidden;background:var(--bg-soft);}
+.card-img img{
+  width:100%;height:100%;object-fit:cover;
+  transition:transform .55s var(--ease), filter .55s var(--ease);
+  filter:saturate(1.05);
+}
+.service-card:hover .card-img img{transform:scale(1.06);}
+.card-img::after{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg, rgba(10,14,26,.10) 0%, rgba(10,14,26,.62) 100%);
+}
+.card-badge{
+  position:absolute;top:16px;left:16px;z-index:2;
+  padding:6px 12px;border-radius:var(--r-pill);
+  font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+}
+.badge-blue{background:var(--blue);color:#fff;}
+.badge-green{background:var(--green);color:#fff;}
+.badge-navy{background:var(--navy);color:#fff;}
+.card-index{position:absolute;top:16px;right:16px;z-index:2;font-size:12px;font-weight:700;letter-spacing:.1em;color:#fff;opacity:.9;}
+
+.card-body{display:flex;flex-direction:column;gap:12px;padding:var(--gap-in);flex:1;}
+.card-body p{font-size:15px;line-height:1.55;color:var(--muted);}
+.card-body p strong{color:var(--ink-2);font-weight:700;}
+.card-foot{margin-top:auto;padding-top:18px;display:flex;align-items:center;justify-content:space-between;gap:12px;}
+.card-foot .meta{font-size:13px;color:var(--muted);font-weight:500;}
+.circle-arrow{
+  width:40px;height:40px;border-radius:50%;border:1px solid var(--line-strong);
+  display:flex;align-items:center;justify-content:center;
+  font-size:16px;color:var(--ink);transition:all .3s var(--ease);flex-shrink:0;
+}
+.service-card:hover .circle-arrow{background:var(--blue);border-color:var(--blue);color:#fff;transform:rotate(-45deg);}
+
+/* ============ REVIEWS ============ */
+.reviews-head{margin-top:var(--gap-block);margin-bottom:24px;}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap-card);}
+.review-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--r);
+  padding:24px;display:flex;flex-direction:column;gap:14px;
+  transition:transform .35s var(--ease), box-shadow .35s var(--ease), border-color .35s var(--ease);
+}
+.review-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--line-strong);}
+.review-head{display:flex;align-items:center;gap:12px;}
+.review-avatar{
+  width:40px;height:40px;border-radius:50%;
+  background:var(--blue-soft);color:var(--blue);
+  display:flex;align-items:center;justify-content:center;
+  font-weight:700;font-size:14px;flex-shrink:0;
+}
+.review-name{font-size:14px;font-weight:700;color:var(--ink);line-height:1.2;}
+.review-stars{font-size:12px;color:var(--gold);letter-spacing:1px;margin-top:2px;}
+.review-text{font-size:14px;color:var(--muted);line-height:1.55;}
+
+/* ============ NAVY ============ */
+.navy-card{
+  display:grid;grid-template-columns:1fr 1fr;
+  background:var(--navy);border-radius:var(--r-lg);overflow:hidden;
+  min-height:460px;box-shadow:0 40px 80px -40px rgba(15,30,74,.5);
+}
+.navy-content{display:flex;flex-direction:column;gap:20px;padding:56px;justify-content:center;}
+.navy-content .eyebrow{color:var(--sky);}
+.navy-content .eyebrow::before{background:var(--sky);}
+.navy-content h2{color:#fff;}
+.navy-content h2 .accent{color:var(--sky);}
+.navy-content p{color:var(--muted-2);font-size:16px;line-height:1.55;max-width:420px;}
+.navy-list{display:flex;flex-direction:column;gap:14px;margin-top:6px;}
+.navy-list-item{display:flex;align-items:center;gap:12px;color:#fff;font-size:15px;line-height:1.4;}
+.navy-list-item a{color:#fff;text-decoration:none;transition:color .2s;}
+.navy-list-item a:hover{color:var(--sky);}
+.navy-dot{
+  width:24px;height:24px;border-radius:50%;
+  background:rgba(96,165,250,.16);border:1px solid rgba(96,165,250,.3);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--sky);flex-shrink:0;font-size:12px;font-weight:700;
+}
+.navy-actions{margin-top:14px;display:flex;flex-wrap:wrap;gap:12px;}
+.navy-visual{position:relative;background:var(--navy-2);min-height:320px;}
+.navy-visual img{width:100%;height:100%;object-fit:cover;}
+.navy-visual::after{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(90deg, var(--navy) 0%, rgba(15,30,74,.6) 26%, rgba(15,30,74,.18) 62%, rgba(15,30,74,.05) 100%);
+}
+
+/* ============ BLUE BANNER ============ */
+.blue-banner{
+  margin-top:var(--gap-card);background:var(--blue);border-radius:var(--r-lg);
+  padding:48px;display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center;
+  color:#fff;position:relative;overflow:hidden;
+}
+.blue-banner::before{
+  content:'';position:absolute;right:-80px;top:-80px;
+  width:320px;height:320px;border-radius:50%;
+  background:radial-gradient(circle, rgba(255,255,255,.14), transparent 70%);
+  pointer-events:none;
+}
+.blue-banner h2{color:#fff;font-size:clamp(26px,3vw,38px);line-height:1.12;margin-bottom:14px;letter-spacing:-.025em;}
+.blue-banner .rating-row{
+  display:inline-flex;align-items:center;gap:10px;
+  margin-bottom:18px;padding:6px 14px;border-radius:var(--r-pill);
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);
+  font-size:13px;font-weight:600;
+}
+.blue-banner .rating-row .star{color:var(--gold);}
+.blue-banner .contacts{display:flex;flex-wrap:wrap;gap:10px 28px;font-size:15px;color:rgba(255,255,255,.9);font-weight:500;}
+.blue-banner .contacts span{display:inline-flex;align-items:center;gap:8px;}
+.blue-banner .contacts svg{width:16px;height:16px;opacity:.85;flex-shrink:0;}
+.blue-banner .btn-wa{padding:18px 32px;font-size:16px;box-shadow:0 0 0 3px rgba(255,255,255,.15), var(--shadow-green);}
+.blue-banner .btn-wa:hover{box-shadow:0 0 0 3px rgba(255,255,255,.25), 0 18px 38px -14px rgba(16,185,129,.7);}
+
+/* ============ REVEAL ============ */
+[data-reveal]{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease), transform .7s var(--ease);}
+[data-reveal].visible{opacity:1;transform:none;}
+[data-reveal][data-delay="1"]{transition-delay:.08s;}
+[data-reveal][data-delay="2"]{transition-delay:.16s;}
+[data-reveal][data-delay="3"]{transition-delay:.24s;}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.001ms !important;transition-duration:.001ms !important;}
+  [data-reveal]{opacity:1;transform:none;}
+  .service-card:hover,.mini-card:hover,.btn:hover,.review-card:hover{transform:none !important;}
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width:1100px){
+  .hero{grid-template-columns:1fr minmax(360px,44%);}
+  .hero-text{padding:72px 40px 72px 40px;}
+  .navy-content{padding:44px;}
+}
+@media (max-width:900px){
+  .section{padding:72px 0;}
+  .hero{grid-template-columns:1fr;min-height:auto;}
+  .hero-text{padding:56px 24px 40px;}
+  .hero-text-inner{max-width:none;}
+  .hero-visual{min-height:420px;}
+  .hero-visual::after{background:linear-gradient(180deg, rgba(255,255,255,0) 0%, rgba(15,30,74,.10) 40%, rgba(15,30,74,.65) 100%);}
+  .hero-badge{left:24px;bottom:24px;}
+  .hero-metrics-wrap{margin-top:20px;}
+  .hero-metrics{grid-template-columns:1fr 1fr;justify-content:stretch;padding:0 24px;}
+  .process-strip{grid-template-columns:1fr;gap:16px;padding:24px;}
+  .services-grid,.reviews-grid{grid-template-columns:1fr;}
+  .navy-card{grid-template-columns:1fr;}
+  .navy-visual{min-height:280px;order:-1;}
+  .navy-visual::after{background:linear-gradient(180deg, rgba(15,30,74,0) 0%, rgba(15,30,74,.15) 40%, var(--navy) 100%);}
+  .navy-content{padding:36px 28px 44px;}
+  .blue-banner{grid-template-columns:1fr;padding:36px 28px;gap:24px;}
+  .section-head{flex-direction:column;align-items:flex-start;gap:16px;}
+  .section-head p{max-width:none;}
+}
+@media (max-width:520px){
+  .hero-metrics{grid-template-columns:1fr;}
+  .hero-actions{flex-direction:column;align-items:stretch;}
+  .hero-actions .btn{width:100%;}
+  .card-img{height:180px;}
+  .navy-actions .btn{width:100%;}
+  .blue-banner .btn-wa{width:100%;}
+}
+</style>
+</head>
+<body>
+
+<!-- =====================================================
+     БЛОК 1 — HERO (ATTENTION)
+     ===================================================== -->
+<section class="hero">
+  <div class="hero-text">
+    <div class="hero-text-inner" data-reveal>
+      <span class="eyebrow">Стоматология · Махачкала · с 2003 года</span>
+      <h1>Стоматологическая клиника <span class="accent">«Здоровье»</span> в Махачкале</h1>
+      <p class="lead">Полный спектр стоматологии: терапия, ортопедия, хирургия, ортодонтия и гигиена. Принимаем взрослых и детей ежедневно с 08:00 до 21:00.</p>
+      <div class="hero-actions">
+        <a class="btn btn-wa"
+           href="https://wa.me/79886400555?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%B8%D1%91%D0%BC%20%D0%B2%20%D0%BA%D0%BB%D0%B8%D0%BD%D0%B8%D0%BA%D1%83%20%C2%AB%D0%97%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D1%8C%D0%B5%C2%BB."
+           target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.2-1.3c1.4.8 3 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3c-.8-1.3-1.3-2.9-1.3-4.5C3.5 7.3 7.3 3.5 12 3.5S20.5 7.3 20.5 12 16.7 20.2 12 20.2z"/></svg>
+          Написать в WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="tel:+79886400555">Позвонить</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=1400&q=80"
+         alt="Стоматологическая клиника «Здоровье» в Махачкале"
+         loading="eager">
+    <div class="hero-badge">
+      <span class="star">★</span> 4,5 · 21 отзыв на Яндекс.Картах
+    </div>
+  </div>
+</section>
+
+<div class="hero-metrics-wrap">
+  <div class="hero-metrics">
+    <div class="mini-card" data-reveal>
+      <div class="num blue">4,5</div>
+      <div class="label">Рейтинг клиники на Яндекс.Картах</div>
+    </div>
+    <div class="mini-card" data-reveal data-delay="1">
+      <div class="num navy">20+</div>
+      <div class="label">Лет опыта — работаем с 2003 года</div>
+    </div>
+  </div>
+</div>
+
+<!-- =====================================================
+     БЛОК 2 — SERVICES + REVIEWS (INTEREST + DESIRE)
+     ===================================================== -->
+<section class="section soft">
+  <div class="container">
+
+    <div class="section-head" data-reveal>
+      <div>
+        <span class="eyebrow">Услуги клиники</span>
+        <h2>Полный спектр стоматологии <span class="accent">в одном центре</span></h2>
+      </div>
+      <p>Терапевты, ортопеды, хирурги, ортодонты и гигиенисты — одна команда, которая ведёт пациента от диагностики до результата.</p>
+    </div>
+
+    <div class="process-strip" data-reveal>
+      <div class="step">
+        <span class="step-num">01</span>
+        <div class="step-body">
+          <strong>Диагностика и консультация</strong>
+          <span>Врач оценивает состояние зубов и отвечает на все вопросы.</span>
+        </div>
+      </div>
+      <div class="step">
+        <span class="step-num">02</span>
+        <div class="step-body">
+          <strong>План лечения</strong>
+          <span>Согласуем процедуры, сроки и стоимость до начала работы.</span>
+        </div>
+      </div>
+      <div class="step">
+        <span class="step-num">03</span>
+        <div class="step-body">
+          <strong>Процедура и наблюдение</strong>
+          <span>Индивидуальный подход и контроль результата после лечения.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="services-grid">
+
+      <a class="service-card" data-reveal
+         href="https://wa.me/79886400555?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%82%D0%B5%D1%80%D0%B0%D0%BF%D0%B8%D1%8F%20%D0%B8%20%D0%B3%D0%B8%D0%B3%D0%B8%D0%B5%D0%BD%D0%B0."
+         target="_blank" rel="noopener">
+        <div class="card-img">
+          <span class="card-badge badge-blue">Терапевты</span>
+          <span class="card-index">01</span>
+          <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1000&q=80"
+               alt="Терапия и гигиена в стоматологии «Здоровье»"
+               loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Терапия и гигиена</h3>
+          <p><strong>Лечение и профилактика</strong> — кариес, пульпит, периодонтит, профессиональная чистка и отбеливание.</p>
+          <div class="card-foot">
+            <span class="meta">Терапевты и гигиенисты</span>
+            <span class="circle-arrow" aria-hidden="true">→</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="service-card" data-reveal data-delay="1"
+         href="https://wa.me/79886400555?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BE%D1%80%D1%82%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F%20%D0%B8%20%D1%85%D0%B8%D1%80%D1%83%D1%80%D0%B3%D0%B8%D1%8F."
+         target="_blank" rel="noopener">
+        <div class="card-img">
+          <span class="card-badge badge-navy">Ортопеды</span>
+          <span class="card-index">02</span>
+          <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1000&q=80"
+               alt="Ортопедия и хирургия в стоматологии «Здоровье»"
+               loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Ортопедия и хирургия</h3>
+          <p><strong>Восстановление и протезирование</strong> — бюгельные протезы, синуслифтинг, удаление зубного камня.</p>
+          <div class="card-foot">
+            <span class="meta">Ортопеды и хирурги</span>
+            <span class="circle-arrow" aria-hidden="true">→</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="service-card" data-reveal data-delay="2"
+         href="https://wa.me/79886400555?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BE%D1%80%D1%82%D0%BE%D0%B4%D0%BE%D0%BD%D1%82%D0%B8%D1%8F%20%D0%B8%20%D1%8D%D1%81%D1%82%D0%B5%D1%82%D0%B8%D0%BA%D0%B0."
+         target="_blank" rel="noopener">
+        <div class="card-img">
+          <span class="card-badge badge-green">Ортодонты</span>
+          <span class="card-index">03</span>
+          <img src="https://images.unsplash.com/photo-1620331311520-246422fd82f9?auto=format&fit=crop&w=1000&q=80"
+               alt="Ортодонтия и эстетика в стоматологии «Здоровье»"
+               loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Ортодонтия и эстетика</h3>
+          <p><strong>Ровные зубы и улыбка</strong> — брекет-системы для взрослых и детей, восстановление эмали, отбеливание лазером.</p>
+          <div class="card-foot">
+            <span class="meta">Ортодонты</span>
+            <span class="circle-arrow" aria-hidden="true">→</span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    <div class="reviews-head" data-reveal>
+      <span class="eyebrow">Отзывы пациентов</span>
+      <h2 style="margin-top:14px;">Что говорят <span class="accent">наши пациенты</span></h2>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review-card" data-reveal>
+        <div class="review-head">
+          <div class="review-avatar">А</div>
+          <div>
+            <div class="review-name">Арсен А.</div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+        </div>
+        <p class="review-text">«Лечимся всей семьёй только в этой стоматологии уже не один год. Уровень обслуживания на должном уровне — рекомендую».</p>
+      </div>
+      <div class="review-card" data-reveal data-delay="1">
+        <div class="review-head">
+          <div class="review-avatar">S</div>
+          <div>
+            <div class="review-name">Sofiya</div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+        </div>
+        <p class="review-text">«Благодарность гигиенисту Таисии за невероятно бережное отношение к пациентам. Раньше боялась чистки — теперь нет».</p>
+      </div>
+      <div class="review-card" data-reveal data-delay="2">
+        <div class="review-head">
+          <div class="review-avatar">М</div>
+          <div>
+            <div class="review-name">Магомед А.</div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+        </div>
+        <p class="review-text">«Персонал грамотный, обходительный. Цены намного ниже городских, а качество — на уровне».</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- =====================================================
+     БЛОК 3 — ACTION (NAVY + BLUE BANNER)
+     ===================================================== -->
+<section class="section">
+  <div class="container">
+
+    <div class="navy-card" data-reveal>
+      <div class="navy-content">
+        <span class="eyebrow">Запись на приём</span>
+        <h2>Запишитесь <span class="accent">в «Здоровье»</span></h2>
+        <p>Позвоните или напишите в WhatsApp — подберём удобное время и ответим на вопросы о лечении, сроках и стоимости.</p>
+
+        <div class="navy-list">
+          <div class="navy-list-item">
+            <span class="navy-dot">1</span>
+            <span>Махачкала, ул. Магомедтагирова, 52А, 1 этаж</span>
+          </div>
+          <div class="navy-list-item">
+            <span class="navy-dot">2</span>
+            <span>
+              <a href="tel:+79886400555">+7 (988) 640-05-55</a>
+              &nbsp;·&nbsp;
+              <a href="tel:+79882602666">+7 (988) 260-26-66</a>
+            </span>
+          </div>
+          <div class="navy-list-item">
+            <span class="navy-dot">3</span>
+            <span>Ежедневно · 08:00–21:00</span>
+          </div>
+        </div>
+
+        <div class="navy-actions">
+          <a class="btn btn-wa"
+             href="https://wa.me/79886400555?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%B8%D1%91%D0%BC."
+             target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.2-1.3c1.4.8 3 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3c-.8-1.3-1.3-2.9-1.3-4.5C3.5 7.3 7.3 3.5 12 3.5S20.5 7.3 20.5 12 16.7 20.2 12 20.2z"/></svg>
+            Написать в WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="navy-visual">
+        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80"
+             alt="Кабинет стоматологии «Здоровье»"
+             loading="lazy">
+      </div>
+    </div>
+
+    <div class="blue-banner" data-reveal>
+      <div>
+        <h2>Запишитесь на консультацию</h2>
+        <div class="rating-row">
+          <span class="star">★</span> 4,5 из 5 · 21 отзыв на Яндекс.Картах
+        </div>
+        <div class="contacts">
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Махачкала, ул. Магомедтагирова, 52А, 1 этаж
+          </span>
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2 4.2 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L8 9.5a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6A2 2 0 0 1 22 16.9z"/></svg>
+            +7 (988) 640-05-55
+          </span>
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            Ежедневно · 08:00–21:00
+          </span>
+        </div>
+      </div>
+
+      <a class="btn btn-wa"
+         href="https://wa.me/79886400555?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E."
+         target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.2-1.3c1.4.8 3 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3c-.8-1.3-1.3-2.9-1.3-4.5C3.5 7.3 7.3 3.5 12 3.5S20.5 7.3 20.5 12 16.7 20.2 12 20.2z"/></svg>
+        Написать в WhatsApp
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<script>
+(function(){
+  var els = document.querySelectorAll('[data-reveal]');
+  if (!('IntersectionObserver' in window)) {
+    els.forEach(function(el){ el.classList.add('visible'); });
+    return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (e.isIntersecting){
+        e.target.classList.add('visible');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  els.forEach(function(el){ io.observe(el); });
+})();
+</script>
+
+</body>
+</html>
